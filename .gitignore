@@ -1,0 +1,7 @@
+# Full OpenFOAM / meshing logs: very large (up to 330 MB) and record the host and home path.
+# Each case keeps a scrubbed log_tail_*.txt instead.
+cfd/**/log.*
+# Zips repackage files that are already in the repo
+*.zip
+__pycache__/
+*.pyc

@@ -1,0 +1,19 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    object omega;
+}
+
+dimensions [0 0 -1 0 0 0 0];
+internalField uniform 8720.67;
+boundaryField
+{
+    inlet { type fixedValue; value uniform 8720.67; }
+    outlet { type inletOutlet; inletValue uniform 8720.67; value uniform 8720.67; }
+    blade { type omegaWallFunction; value uniform 8720.67; }
+    cyc_lo { type cyclicAMI; }
+    cyc_hi { type cyclicAMI; }
+    frontBack { type empty; }
+}

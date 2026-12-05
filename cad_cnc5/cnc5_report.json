@@ -1,0 +1,172 @@
+{
+ "design": {
+  "case": "rateau3_alu2700_p72",
+  "d_mean": 112.24907826898655,
+  "blades": 74,
+  "blade_height": 8.0,
+  "metal_angle": 30.0,
+  "edge": 0.4,
+  "ring_bore": 142,
+  "plate_dia": 194,
+  "rod_offset_deg": 22.5,
+  "stages": [
+   {
+    "n": 1,
+    "throat_d": 3.619,
+    "area_mm2": 10.29,
+    "d_app": 6.51,
+    "cone": 2.51,
+    "land": 10.75,
+    "total": 42.83
+   },
+   {
+    "n": 2,
+    "throat_d": 3.422,
+    "area_mm2": 18.39,
+    "d_app": 6.16,
+    "cone": 2.37,
+    "land": 10.34,
+    "total": 42.83
+   },
+   {
+    "n": 4,
+    "throat_d": 3.235,
+    "area_mm2": 32.88,
+    "d_app": 5.82,
+    "cone": 2.24,
+    "land": 9.96,
+    "total": 42.83
+   }
+  ]
+ },
+ "rotor_blisk": {
+  "solids": 1,
+  "volume_cm3": 51.76,
+  "mass_al_g": 139.7,
+  "size_mm": [
+   8.4,
+   120.4,
+   120.2
+  ]
+ },
+ "inlet_plate_stage1_nozzles": {
+  "solids": 1,
+  "volume_cm3": 419.03,
+  "mass_al_g": 1131.4,
+  "size_mm": [
+   20.5,
+   194.0,
+   194.0
+  ]
+ },
+ "plenum_cover": {
+  "solids": 1,
+  "volume_cm3": 13.47,
+  "mass_al_g": 36.4,
+  "size_mm": [
+   12.0,
+   45.1,
+   30.5
+  ]
+ },
+ "diaphragm_stage2": {
+  "solids": 1,
+  "volume_cm3": 330.03,
+  "mass_al_g": 891.1,
+  "size_mm": [
+   19.6,
+   194.0,
+   194.0
+  ]
+ },
+ "diaphragm_stage3": {
+  "solids": 1,
+  "volume_cm3": 328.56,
+  "mass_al_g": 887.1,
+  "size_mm": [
+   19.3,
+   194.0,
+   194.0
+  ]
+ },
+ "exhaust_plate": {
+  "solids": 1,
+  "volume_cm3": 410.22,
+  "mass_al_g": 1107.6,
+  "size_mm": [
+   15.0,
+   194.0,
+   194.0
+  ]
+ },
+ "casing_ring": {
+  "solids": 1,
+  "volume_cm3": 54.66,
+  "mass_al_g": 147.6,
+  "size_mm": [
+   14.5,
+   158.0,
+   158.0
+  ]
+ },
+ "spacer_0": {
+  "solids": 1,
+  "volume_cm3": 0.17,
+  "mass_al_g": 0.5,
+  "size_mm": [
+   2.0,
+   16.0,
+   16.0
+  ]
+ },
+ "spacer_1": {
+  "solids": 1,
+  "volume_cm3": 1.47,
+  "mass_al_g": 4.0,
+  "size_mm": [
+   17.5,
+   16.0,
+   16.0
+  ]
+ },
+ "spacer_2": {
+  "solids": 1,
+  "volume_cm3": 1.47,
+  "mass_al_g": 4.0,
+  "size_mm": [
+   17.5,
+   16.0,
+   16.0
+  ]
+ },
+ "spacer_3": {
+  "solids": 1,
+  "volume_cm3": 0.29,
+  "mass_al_g": 0.8,
+  "size_mm": [
+   3.5,
+   16.0,
+   16.0
+  ]
+ },
+ "shaft": {
+  "solids": 1,
+  "volume_cm3": 13.98,
+  "mass_al_g": 37.7,
+  "size_mm": [
+   124.5,
+   12.0,
+   12.0
+  ]
+ },
+ "assembly": {
+  "solids": 20,
+  "volume_cm3": 1848.36,
+  "mass_al_g": 4990.6,
+  "size_mm": [
+   143.5,
+   194.0,
+   194.0
+  ]
+ }
+}

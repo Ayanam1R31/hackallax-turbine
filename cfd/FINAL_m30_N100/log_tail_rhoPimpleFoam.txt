@@ -1,0 +1,200 @@
+deltaT = 4.1613264e-100
+Time = 0.00079988987
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 0.0045529347, Final residual = 1.1735365e-17, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0045529347, Final residual = 2.0813398e-17, No Iterations 1
+smoothSolver:  Solving for h, Initial residual = 1, Final residual = 3.1942492e-18, No Iterations 1
+limitTemperature=limitT, Type=Lower, LimitedCells=5, CellsPercent=0.02, Tmin=60, UnlimitedTmin=60
+limitTemperature=limitT, Type=Upper, LimitedCells=30, CellsPercent=0.15, Tmax=600, UnlimitedTmax=600
+DILUPBiCGStab:  Solving for p, Initial residual = 0.044783329, Final residual = 4.0669791e-11, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 7.2433449e-07, Final residual = 5.5111083e-17, No Iterations 1
+pressureControl: p max 785731.35
+pressureControl: p min 0.0086228559
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 7.156673e-05, global = 5.8716404e-05, cumulative = 0.013212881
+DILUPBiCGStab:  Solving for p, Initial residual = 0.044782992, Final residual = 4.4062701e-12, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 7.2369772e-07, Final residual = 2.5268046e-17, No Iterations 1
+pressureControl: p max 785731.35
+pressureControl: p min 0.0079606657
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 7.1424909e-05, global = 5.8725962e-05, cumulative = 0.013271607
+PIMPLE: iteration 2
+smoothSolver:  Solving for Ux, Initial residual = 0.32025042, Final residual = 1.4181379e-14, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.32025042, Final residual = 1.4189413e-14, No Iterations 1
+smoothSolver:  Solving for h, Initial residual = 1, Final residual = 5.6629162e-20, No Iterations 1
+limitTemperature=limitT, Type=Lower, LimitedCells=3, CellsPercent=0.01, Tmin=60, UnlimitedTmin=60
+limitTemperature=limitT, Type=Upper, LimitedCells=35, CellsPercent=0.17, Tmax=600, UnlimitedTmax=600
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045416166, Final residual = 7.2689948e-13, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 6.6987978e-10, Final residual = 6.6987978e-10, No Iterations 0
+pressureControl: p max 306000.71
+pressureControl: p min 0.00057401019
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.7509724e-06, global = 8.3788433e-08, cumulative = 0.013271691
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045413906, Final residual = 4.1554694e-15, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 6.7602175e-10, Final residual = 6.7602175e-10, No Iterations 0
+pressureControl: p max 304624.69
+pressureControl: p min 0.00058556911
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.7336493e-06, global = 6.6455321e-08, cumulative = 0.013271758
+smoothSolver:  Solving for omega, Initial residual = 0.00028974384, Final residual = 4.9790377e-09, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 0.0046522643, Final residual = 1.4713722e-09, No Iterations 1
+ExecutionTime = 992.81 s  ClockTime = 993 s
+
+forces forces write:
+    Sum of forces
+        Total    : (1.7168699e+93 1.3186337e+93 6.3981244e-07)
+        Pressure : (0.065583972 0.046804202 -6.0654777e-20)
+        Viscous  : (1.7168699e+93 1.3186337e+93 6.3981244e-07)
+    Sum of moments
+        Total    : (-6.5931687e+88 8.5843497e+88 1.3696339e+89)
+        Pressure : (-2.3402101e-06 3.2791986e-06 0.00011433206)
+        Viscous  : (-6.5931687e+88 8.5843497e+88 1.3696339e+89)
+Courant Number mean: 1.2161501e-05 max: 0.57970339
+deltaT = 4.7355961e-100
+Time = 0.00079988987
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 0.0045599389, Final residual = 3.0887874e-18, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0045599389, Final residual = 8.2993673e-18, No Iterations 1
+smoothSolver:  Solving for h, Initial residual = 1, Final residual = 1.5703429e-19, No Iterations 1
+limitTemperature=limitT, Type=Lower, LimitedCells=3, CellsPercent=0.01, Tmin=60, UnlimitedTmin=60
+limitTemperature=limitT, Type=Upper, LimitedCells=33, CellsPercent=0.16, Tmax=600, UnlimitedTmax=600
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045392339, Final residual = 3.0894325e-12, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 6.4441431e-08, Final residual = 6.1584406e-18, No Iterations 1
+pressureControl: p max 785731.35
+pressureControl: p min 0.00071255208
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 7.1583939e-05, global = 5.8586877e-05, cumulative = 0.013330344
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045391717, Final residual = 3.7010573e-13, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 6.4401213e-08, Final residual = 2.6009251e-18, No Iterations 1
+pressureControl: p max 785731.35
+pressureControl: p min 0.00067173937
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 7.1493317e-05, global = 5.8596094e-05, cumulative = 0.013388941
+PIMPLE: iteration 2
+smoothSolver:  Solving for Ux, Initial residual = 0.32025671, Final residual = 8.4984321e-16, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.32025671, Final residual = 8.4783225e-16, No Iterations 1
+smoothSolver:  Solving for h, Initial residual = 1, Final residual = 5.2146728e-22, No Iterations 1
+limitTemperature=limitT, Type=Lower, LimitedCells=4, CellsPercent=0.02, Tmin=60, UnlimitedTmin=60
+limitTemperature=limitT, Type=Upper, LimitedCells=34, CellsPercent=0.17, Tmax=600, UnlimitedTmax=600
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045448161, Final residual = 5.4333791e-14, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.9294426e-11, Final residual = 5.9294426e-11, No Iterations 0
+pressureControl: p max 789297.01
+pressureControl: p min 5.0768795e-05
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 4.4858878e-05, global = 4.3190569e-05, cumulative = 0.013432131
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045450197, Final residual = 2.5213839e-16, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.9650114e-11, Final residual = 5.9650114e-11, No Iterations 0
+pressureControl: p max 789297.01
+pressureControl: p min 5.1455911e-05
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 4.4835282e-05, global = 4.3166967e-05, cumulative = 0.013475298
+smoothSolver:  Solving for omega, Initial residual = 0.0001805637, Final residual = 3.7136363e-09, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 0.0047020592, Final residual = 1.0569414e-09, No Iterations 1
+ExecutionTime = 992.86 s  ClockTime = 993 s
+
+forces forces write:
+    Sum of forces
+        Total    : (1.7168699e+94 1.3186337e+94 6.5118744e-06)
+        Pressure : (0.065584314 0.046804795 -6.0654777e-20)
+        Viscous  : (1.7168699e+94 1.3186337e+94 6.5118744e-06)
+    Sum of moments
+        Total    : (-6.5931687e+89 8.5843497e+89 1.3696339e+90)
+        Pressure : (-2.3402397e-06 3.2792157e-06 0.00011433203)
+        Viscous  : (-6.5931687e+89 8.5843497e+89 1.3696339e+90)
+Courant Number mean: 1.2207702e-05 max: 0.58746552
+deltaT = 5.3804811e-100
+Time = 0.00079988987
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 0.004568743, Final residual = 2.0551873e-17, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.004568743, Final residual = 1.1939625e-17, No Iterations 1
+smoothSolver:  Solving for h, Initial residual = 1, Final residual = 2.2367269e-21, No Iterations 1
+limitTemperature=limitT, Type=Lower, LimitedCells=5, CellsPercent=0.02, Tmin=60, UnlimitedTmin=60
+limitTemperature=limitT, Type=Upper, LimitedCells=36, CellsPercent=0.18, Tmax=600, UnlimitedTmax=600
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045448288, Final residual = 2.3626775e-13, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.6758263e-09, Final residual = 5.6758263e-09, No Iterations 0
+pressureControl: p max 791069.09
+pressureControl: p min 5.9464259e-05
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 8.5644199e-05, global = 7.2503598e-05, cumulative = 0.013547802
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045448642, Final residual = 1.6979209e-14, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.6733754e-09, Final residual = 5.6733754e-09, No Iterations 0
+pressureControl: p max 791069.09
+pressureControl: p min 5.703864e-05
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 8.5603484e-05, global = 7.2505548e-05, cumulative = 0.013620307
+PIMPLE: iteration 2
+smoothSolver:  Solving for Ux, Initial residual = 0.32027568, Final residual = 8.0244394e-17, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.32027568, Final residual = 6.8564482e-17, No Iterations 1
+smoothSolver:  Solving for h, Initial residual = 1, Final residual = 4.7984655e-24, No Iterations 1
+limitTemperature=limitT, Type=Lower, LimitedCells=2, CellsPercent=0.01, Tmin=60, UnlimitedTmin=60
+limitTemperature=limitT, Type=Upper, LimitedCells=39, CellsPercent=0.19, Tmax=600, UnlimitedTmax=600
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045453614, Final residual = 1.7442422e-15, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.2626034e-12, Final residual = 5.2626034e-12, No Iterations 0
+pressureControl: p max 791069.09
+pressureControl: p min 4.4886547e-06
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 2.8687776e-05, global = 2.7018109e-05, cumulative = 0.013647325
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045450792, Final residual = 1.3564006e-17, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.1485735e-12, Final residual = 5.1485735e-12, No Iterations 0
+pressureControl: p max 791069.09
+pressureControl: p min 4.528858e-06
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 2.8673233e-05, global = 2.7003557e-05, cumulative = 0.013674329
+smoothSolver:  Solving for omega, Initial residual = 0.0001200344, Final residual = 6.5423564e-10, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 0.0046473833, Final residual = 1.2591165e-10, No Iterations 1
+ExecutionTime = 992.91 s  ClockTime = 993 s
+
+forces forces write:
+    Sum of forces
+        Total    : (1.7168699e+95 1.3186337e+95 6.7853958e-05)
+        Pressure : (0.065584703 0.046805468 -6.0654777e-20)
+        Viscous  : (1.7168699e+95 1.3186337e+95 6.7853958e-05)
+    Sum of moments
+        Total    : (-6.5931687e+90 8.5843497e+90 1.3696339e+91)
+        Pressure : (-2.3402734e-06 3.2792352e-06 0.00011433199)
+        Viscous  : (-6.5931687e+90 8.5843497e+90 1.3696339e+91)
+Courant Number mean: 1.1561489e-05 max: 0.54465425
+deltaT = 6.1707778e-100
+Time = 0.00079988987
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 0.0045226445, Final residual = 3.6767799e-19, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0045226445, Final residual = 9.18625e-18, No Iterations 1
+smoothSolver:  Solving for h, Initial residual = 1, Final residual = 1.2662599e-23, No Iterations 1
+limitTemperature=limitT, Type=Lower, LimitedCells=4, CellsPercent=0.02, Tmin=60, UnlimitedTmin=60
+limitTemperature=limitT, Type=Upper, LimitedCells=38, CellsPercent=0.19, Tmax=600, UnlimitedTmax=600
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045450627, Final residual = 4.3721174e-16, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 4.9448144e-10, Final residual = 4.9448144e-10, No Iterations 0
+pressureControl: p max 789821.59
+pressureControl: p min 4.9765658e-06
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 7.0603775e-05, global = 6.07228e-05, cumulative = 0.013735052
+DILUPBiCGStab:  Solving for p, Initial residual = 0.045452849, Final residual = 7.4121562e-17, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 4.9468693e-10, Final residual = 4.9468693e-10, No Iterations 0
+pressureControl: p max 789821.59
+pressureControl: p min 4.9765658e-06
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 7.0433043e-05, global = 6.0751631e-05, cumulative = 0.013795803
+PIMPLE: iteration 2
+smoothSolver:  Solving for Ux, Initial residual = 0.32023724, Final residual = 2.6920742e-17, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.32023724, Final residual = 3.1371088e-18, No Iterations 1
+[stack trace]
+=============
+#1  Foam::sigFpe::sigHandler(int) in <platforms>/linux64GccDPInt32Opt/lib/libOpenFOAM.so
+#2  ? in /lib/x86_64-linux-gnu/libc.so.6
+#3  ? in <platforms>/linux64GccDPInt32Opt/lib/libfiniteVolume.so
+#4  ? in <platforms>/linux64GccDPInt32Opt/lib/libfiniteVolume.so
+#5  ? in <platforms>/linux64GccDPInt32Opt/lib/libfiniteVolume.so
+#6  ? in <platforms>/linux64GccDPInt32Opt/bin/rhoPimpleFoam
+#7  ? in <platforms>/linux64GccDPInt32Opt/bin/rhoPimpleFoam
+#8  ? in /lib/x86_64-linux-gnu/libc.so.6
+#9  __libc_start_main in /lib/x86_64-linux-gnu/libc.so.6
+#10  ? in <platforms>/linux64GccDPInt32Opt/bin/rhoPimpleFoam
+=============

@@ -1,0 +1,20 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    object T;
+}
+
+dimensions [0 0 0 1 0 0 0];
+internalField uniform 293.15;
+boundaryField
+{
+    inlet { type totalTemperature; T0 uniform 293.15; gamma 1.4; value uniform 293.15; }
+    nozzle { type zeroGradient; }
+    entrain { type inletOutlet; inletValue uniform 293.15; value uniform 293.15; }
+    ambient { type inletOutlet; inletValue uniform 293.15; value uniform 293.15; }
+    outlet { type inletOutlet; inletValue uniform 293.15; value uniform 293.15; }
+    wedgeBack { type wedge; }
+    wedgeFront { type wedge; }
+}

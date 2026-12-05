@@ -1,0 +1,24 @@
+{
+ "blade": {
+  "name": "b0",
+  "chord_x": 0.008,
+  "metal": 25,
+  "metal_out": null,
+  "t_max": 0.0018,
+  "t_edge": 0.0004,
+  "pitch": 0.005,
+  "span": 0.0001,
+  "h_blade": 6e-05,
+  "h_far": 0.00016,
+  "first": 2.5e-05,
+  "up": 1.0,
+  "shape": "const_area",
+  "down": 1.5
+ },
+ "inflow": {
+  "w": 208,
+  "beta": 25.6,
+  "T": 245,
+  "p": 403400
+ }
+}

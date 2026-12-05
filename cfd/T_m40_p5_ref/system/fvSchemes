@@ -1,0 +1,20 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object fvSchemes;
+}
+
+
+ddtSchemes { default Euler; }
+gradSchemes { default Gauss linear; limited cellLimited Gauss linear 1; grad(U) $limited; grad(h) $limited; grad(k) $limited; grad(omega) $limited; }
+divSchemes { default none;
+  div(phi,U) Gauss linearUpwind grad(U); div(phi,h) Gauss linearUpwind grad(h);
+  div(phi,K) Gauss upwind; div(phid,p) Gauss limitedLinear 1; div(phiv,p) Gauss linear;
+  div(phi,k) Gauss upwind; div(phi,omega) Gauss upwind;
+  div(((rho*nuEff)*dev2(T(grad(U))))) Gauss linear; }
+laplacianSchemes { default Gauss linear limited corrected 0.5; }
+interpolationSchemes { default linear; }
+snGradSchemes { default limited corrected 0.5; }
+wallDist { method meshWave; }

@@ -1,0 +1,18 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object controlDict;
+}
+
+
+application rhoPimpleFoam;
+startFrom latestTime; startTime 0; stopAt endTime; endTime 16000;
+deltaT 1; writeControl timeStep; writeInterval 8000; purgeWrite 1;
+writeFormat binary; writePrecision 8; timeFormat general; timePrecision 8;
+functions
+{
+    mIn { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet;
+           operation sum; fields (phi); writeFields false; writeControl timeStep; writeInterval 10; }
+}

@@ -1,0 +1,6 @@
+{
+  "file-series-version" : "1.0",
+  "files" : [
+    { "name" : "test_A_single_row1_M1.6_15000.vtm", "time" : 15000 }
+  ]
+}

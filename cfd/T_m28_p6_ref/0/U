@@ -1,0 +1,19 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volVectorField;
+    object U;
+}
+
+dimensions [0 1 -1 0 0 0 0];
+internalField uniform (13.4765 23.6268 0);
+boundaryField
+{
+    inlet { type pressureDirectedInletOutletVelocity; inletDirection uniform (0.495459 0.868632 0); value uniform (13.4765 23.6268 0); }
+    outlet { type pressureInletOutletVelocity; value uniform (0 0 0); }
+    blade { type noSlip; }
+    cyc_lo { type cyclicAMI; }
+    cyc_hi { type cyclicAMI; }
+    frontBack { type empty; }
+}

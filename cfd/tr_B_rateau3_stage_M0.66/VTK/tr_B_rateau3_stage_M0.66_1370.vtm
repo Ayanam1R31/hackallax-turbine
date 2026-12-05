@@ -1,0 +1,19 @@
+<?xml version='1.0'?>
+<!-- time='4.67322e-05' -->
+<VTKFile type='vtkMultiBlockDataSet' version='1.0' byte_order='LittleEndian' header_type='UInt64'>
+  <vtkMultiBlockDataSet>
+    <DataSet name='internal' file='tr_B_rateau3_stage_M0.66_1370/internal.vtu' />
+    <Block name='boundary'>
+      <DataSet name='outlet' file='tr_B_rateau3_stage_M0.66_1370/boundary/outlet.vtp' />
+      <DataSet name='inlet' file='tr_B_rateau3_stage_M0.66_1370/boundary/inlet.vtp' />
+      <DataSet name='cyc_lo' file='tr_B_rateau3_stage_M0.66_1370/boundary/cyc_lo.vtp' />
+      <DataSet name='cyc_hi' file='tr_B_rateau3_stage_M0.66_1370/boundary/cyc_hi.vtp' />
+      <DataSet name='blade' file='tr_B_rateau3_stage_M0.66_1370/boundary/blade.vtp' />
+    </Block>
+  </vtkMultiBlockDataSet>
+  <FieldData>
+    <DataArray type='Float32' Name='TimeValue' NumberOfTuples='1' format='ascii'>
+4.6732199e-05
+    </DataArray>
+  </FieldData>
+</VTKFile>

@@ -1,0 +1,200 @@
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.0264758e-05, Final residual = 3.7462344e-10, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00019677703, Final residual = 3.8922345e-09, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.00020452082, Final residual = 1.3835851e-09, No Iterations 2
+smoothSolver:  Solving for h, Initial residual = 1.7796501e-05, Final residual = 1.2008132e-09, No Iterations 2
+DILUPBiCGStab:  Solving for p, Initial residual = 6.0960854e-06, Final residual = 5.7286132e-09, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 6.2623419e-08, Final residual = 1.5942532e-10, No Iterations 1
+pressureControl: p min 19591.907
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0523428e-06, global = -1.0517629e-06, cumulative = -0.10887201
+DILUPBiCGStab:  Solving for p, Initial residual = 8.9445992e-07, Final residual = 8.499237e-11, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.7212395e-10, Final residual = 5.7212395e-10, No Iterations 0
+pressureControl: p min 19591.649
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0537421e-06, global = -1.0519225e-06, cumulative = -0.10887306
+smoothSolver:  Solving for omega, Initial residual = 1.3896031e-05, Final residual = 2.4089803e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 2.6949112e-05, Final residual = 3.3196482e-09, No Iterations 2
+ExecutionTime = 2398.23 s  ClockTime = 2399 s
+
+Flow time scale min/max = 5.7565534e-09, 5e-08
+Smoothed flow time scale min/max = 5.7565534e-09, 5e-08
+Damped flow time scale min/max = 5.7565534e-09, 5e-08
+Time = 15994
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.0236818e-05, Final residual = 3.7543836e-10, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00019608756, Final residual = 3.8735411e-09, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.00020902922, Final residual = 1.5271093e-09, No Iterations 2
+smoothSolver:  Solving for h, Initial residual = 1.7870867e-05, Final residual = 1.2002217e-09, No Iterations 2
+DILUPBiCGStab:  Solving for p, Initial residual = 6.1180866e-06, Final residual = 5.7831887e-09, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 6.1928771e-08, Final residual = 1.5731759e-10, No Iterations 1
+pressureControl: p min 19592.071
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0512122e-06, global = -1.0506421e-06, cumulative = -0.10887411
+DILUPBiCGStab:  Solving for p, Initial residual = 8.9329075e-07, Final residual = 8.3809733e-11, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.5010694e-10, Final residual = 5.5010694e-10, No Iterations 0
+pressureControl: p min 19591.811
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0525271e-06, global = -1.0507981e-06, cumulative = -0.10887516
+smoothSolver:  Solving for omega, Initial residual = 1.387446e-05, Final residual = 2.395881e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 2.6905538e-05, Final residual = 3.3153862e-09, No Iterations 2
+ExecutionTime = 2398.38 s  ClockTime = 2399 s
+
+Flow time scale min/max = 5.7565412e-09, 5e-08
+Smoothed flow time scale min/max = 5.7565412e-09, 5e-08
+Damped flow time scale min/max = 5.7565412e-09, 5e-08
+Time = 15995
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.0209142e-05, Final residual = 3.7631117e-10, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00019554491, Final residual = 3.8549506e-09, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.00020711334, Final residual = 1.5745496e-09, No Iterations 2
+smoothSolver:  Solving for h, Initial residual = 1.7934346e-05, Final residual = 1.199651e-09, No Iterations 2
+DILUPBiCGStab:  Solving for p, Initial residual = 6.1316005e-06, Final residual = 5.8164783e-09, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.9941219e-08, Final residual = 1.5026799e-10, No Iterations 1
+pressureControl: p min 19592.231
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0500473e-06, global = -1.049506e-06, cumulative = -0.10887621
+DILUPBiCGStab:  Solving for p, Initial residual = 8.9240528e-07, Final residual = 8.3473475e-11, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.4313946e-10, Final residual = 5.4313946e-10, No Iterations 0
+pressureControl: p min 19591.969
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0513651e-06, global = -1.0496576e-06, cumulative = -0.10887726
+smoothSolver:  Solving for omega, Initial residual = 1.3847615e-05, Final residual = 2.383778e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 2.6861957e-05, Final residual = 3.3116089e-09, No Iterations 2
+ExecutionTime = 2398.54 s  ClockTime = 2399 s
+
+Flow time scale min/max = 5.7565296e-09, 5e-08
+Smoothed flow time scale min/max = 5.7565296e-09, 5e-08
+Damped flow time scale min/max = 5.7565296e-09, 5e-08
+Time = 15996
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.0177732e-05, Final residual = 3.7719742e-10, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00019495916, Final residual = 3.8366195e-09, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.00020760291, Final residual = 1.4624614e-09, No Iterations 2
+smoothSolver:  Solving for h, Initial residual = 1.7987378e-05, Final residual = 1.1990943e-09, No Iterations 2
+DILUPBiCGStab:  Solving for p, Initial residual = 6.1551882e-06, Final residual = 5.8553723e-09, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 6.1936903e-08, Final residual = 1.5078326e-10, No Iterations 1
+pressureControl: p min 19592.385
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0488988e-06, global = -1.0483547e-06, cumulative = -0.10887831
+DILUPBiCGStab:  Solving for p, Initial residual = 8.9149223e-07, Final residual = 8.3483739e-11, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.5189356e-10, Final residual = 5.5189356e-10, No Iterations 0
+pressureControl: p min 19592.118
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0502713e-06, global = -1.048502e-06, cumulative = -0.10887936
+smoothSolver:  Solving for omega, Initial residual = 1.38246e-05, Final residual = 2.3730692e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 2.681878e-05, Final residual = 3.3079917e-09, No Iterations 2
+ExecutionTime = 2398.68 s  ClockTime = 2399 s
+
+Flow time scale min/max = 5.7565185e-09, 5e-08
+Smoothed flow time scale min/max = 5.7565185e-09, 5e-08
+Damped flow time scale min/max = 5.7565185e-09, 5e-08
+Time = 15997
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.0145321e-05, Final residual = 3.7810402e-10, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00019442777, Final residual = 3.8187905e-09, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.00020902934, Final residual = 1.3145282e-09, No Iterations 2
+smoothSolver:  Solving for h, Initial residual = 1.8057957e-05, Final residual = 1.1985426e-09, No Iterations 2
+DILUPBiCGStab:  Solving for p, Initial residual = 6.1772416e-06, Final residual = 5.9108135e-09, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.9771544e-08, Final residual = 1.5021656e-10, No Iterations 1
+pressureControl: p min 19592.53
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0477338e-06, global = -1.0471853e-06, cumulative = -0.10888041
+DILUPBiCGStab:  Solving for p, Initial residual = 8.906181e-07, Final residual = 8.3628754e-11, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.6761776e-10, Final residual = 5.6761776e-10, No Iterations 0
+pressureControl: p min 19592.249
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0491326e-06, global = -1.0473299e-06, cumulative = -0.10888145
+smoothSolver:  Solving for omega, Initial residual = 1.3794726e-05, Final residual = 2.3641299e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 2.6775321e-05, Final residual = 3.3046859e-09, No Iterations 2
+ExecutionTime = 2398.84 s  ClockTime = 2399 s
+
+Flow time scale min/max = 5.7565079e-09, 5e-08
+Smoothed flow time scale min/max = 5.7565079e-09, 5e-08
+Damped flow time scale min/max = 5.7565079e-09, 5e-08
+Time = 15998
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.0115404e-05, Final residual = 3.7902575e-10, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00019404739, Final residual = 3.8010766e-09, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.00020584911, Final residual = 1.2794701e-09, No Iterations 2
+smoothSolver:  Solving for h, Initial residual = 1.8116402e-05, Final residual = 1.1979848e-09, No Iterations 2
+DILUPBiCGStab:  Solving for p, Initial residual = 6.1967118e-06, Final residual = 5.9565688e-09, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 6.0732822e-08, Final residual = 1.532589e-10, No Iterations 1
+pressureControl: p min 19592.654
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0465648e-06, global = -1.046e-06, cumulative = -0.1088825
+DILUPBiCGStab:  Solving for p, Initial residual = 8.9033384e-07, Final residual = 8.364941e-11, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.6217856e-10, Final residual = 5.6217856e-10, No Iterations 0
+pressureControl: p min 19592.356
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0479236e-06, global = -1.0461416e-06, cumulative = -0.10888355
+smoothSolver:  Solving for omega, Initial residual = 1.3774272e-05, Final residual = 2.3569031e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 2.6734509e-05, Final residual = 3.3014943e-09, No Iterations 2
+ExecutionTime = 2398.98 s  ClockTime = 2399 s
+
+Flow time scale min/max = 5.7564979e-09, 5e-08
+Smoothed flow time scale min/max = 5.7564979e-09, 5e-08
+Damped flow time scale min/max = 5.7564979e-09, 5e-08
+Time = 15999
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.0089583e-05, Final residual = 3.7995294e-10, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00019354836, Final residual = 3.7832711e-09, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.00020506908, Final residual = 1.2139586e-09, No Iterations 2
+smoothSolver:  Solving for h, Initial residual = 1.8170894e-05, Final residual = 1.1974022e-09, No Iterations 2
+DILUPBiCGStab:  Solving for p, Initial residual = 6.2070311e-06, Final residual = 5.9977099e-09, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.9298381e-08, Final residual = 1.5302034e-10, No Iterations 1
+pressureControl: p min 19592.754
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0453806e-06, global = -1.0448202e-06, cumulative = -0.10888459
+DILUPBiCGStab:  Solving for p, Initial residual = 8.8940546e-07, Final residual = 8.3955088e-11, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.540246e-10, Final residual = 5.540246e-10, No Iterations 0
+pressureControl: p min 19592.447
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.046704e-06, global = -1.0449566e-06, cumulative = -0.10888564
+smoothSolver:  Solving for omega, Initial residual = 1.3752343e-05, Final residual = 2.350975e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 2.6694645e-05, Final residual = 3.2984273e-09, No Iterations 2
+ExecutionTime = 2399.13 s  ClockTime = 2400 s
+
+Flow time scale min/max = 5.7564884e-09, 5e-08
+Smoothed flow time scale min/max = 5.7564884e-09, 5e-08
+Damped flow time scale min/max = 5.7564884e-09, 5e-08
+Time = 16000
+
+PIMPLE: iteration 1
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.0056496e-05, Final residual = 3.8091743e-10, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00019287728, Final residual = 3.7659653e-09, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.00020700668, Final residual = 1.3639004e-09, No Iterations 2
+smoothSolver:  Solving for h, Initial residual = 1.8214669e-05, Final residual = 1.1968315e-09, No Iterations 2
+DILUPBiCGStab:  Solving for p, Initial residual = 6.2282403e-06, Final residual = 6.0514438e-09, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.782312e-08, Final residual = 1.4973282e-10, No Iterations 1
+pressureControl: p min 19592.84
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.044182e-06, global = -1.0436297e-06, cumulative = -0.10888668
+DILUPBiCGStab:  Solving for p, Initial residual = 8.881668e-07, Final residual = 8.3318201e-11, No Iterations 1
+DILUPBiCGStab:  Solving for p, Initial residual = 5.6267847e-10, Final residual = 5.6267847e-10, No Iterations 0
+pressureControl: p min 19592.531
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 1.0455099e-06, global = -1.0437603e-06, cumulative = -0.10888772
+smoothSolver:  Solving for omega, Initial residual = 1.3742643e-05, Final residual = 2.3470839e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 2.6656531e-05, Final residual = 3.2955439e-09, No Iterations 2
+ExecutionTime = 2399.27 s  ClockTime = 2400 s
+
+surfaceFieldValue mIn write:
+    sum(inlet) of phi = -0.00011107768
+
+End
+

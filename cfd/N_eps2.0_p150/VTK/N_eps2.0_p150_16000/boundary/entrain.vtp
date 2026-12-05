@@ -1,0 +1,54 @@
+<?xml version='1.0'?>
+<!-- patch='entrain' time='16000' index='16000' -->
+<VTKFile type='PolyData' version='0.1' byte_order='LittleEndian' header_type='UInt64'>
+  <PolyData>
+    <FieldData>
+      <DataArray type='Float32' Name='TimeValue' NumberOfTuples='1' format='binary'>
+BAAAAAAAAAAAAHpG      </DataArray>
+    </FieldData>
+    <Piece NumberOfPoints='62' NumberOfPolys='30'>
+      <Points>
+        <DataArray type='Float32' Name='Points' NumberOfComponents='3' format='binary'>
+6AIAAAAAAACsxSc395DtOjj1pbisxSc395DtOjj1pTisxSc3/+j3OhEvrTisxSc3/+j3OhEvrbisxSc35nQBO8/etDisxSc35nQBO8/etLisxSc3D08HO/cLvTisxSc3D08HO/cLvbisxSc3tIgNO4e+xTisxSc3tIgNO4e+xbisxSc36icUO/7+zjisxSc36icUO/7+zrisxSc3KzMbO2nW2DisxSc3KzMbO2nW2LisxSc3WbEiO2VO4zisxSc3WbEiO2VO47isxSc3yKkqOzBx7jisxSc3yKkqOzBx7risxSc3QyQzO6xJ+jisxSc3QyQzO6xJ+risxSc3Eik8O7ZxAzmsxSc3Eik8O7ZxA7msxSc3B8FFO2IlCjmsxSc3B8FFO2IlCrmsxSc3g/VPO2ZGETmsxSc3g/VPO2ZGEbmsxSc3gNBaO7vbGDmsxSc3gNBaO7vbGLmsxSc3mlxmO8rsIDmsxSc3mlxmO8rsILmsxSc3G6VyO3aBKTmsxSc3G6VyO3aBKbmsxSc3BbZ/OyKiMjmsxSc3BbZ/OyKiMrmsxSc3D86GO7tXPDmsxSc3D86GO7tXPLmsxSc3fTKOO7+rRjmsxSc3fTKOO7+rRrmsxSc3iQ+WO0WoUTmsxSc3iQ+WO0WoUbmsxSc34GyeOwxYXTmsxSc34GyeOwxYXbmsxSc3slKnO4DGaTmsxSc3slKnO4DGabmsxSc3r8mwO8j/djmsxSc3r8mwO8j/drmsxSc3Gtu6O2mIgjmsxSc3Gtu6O2mIgrmsxSc3yZDFO64DijmsxSc3yZDFO64DirmsxSc3NPXQOwX5kTmsxSc3NPXQOwX5kbmsxSc3gBPdOzVwmjmsxSc3gBPdOzVwmrmsxSc3g/fpO4NxozmsxSc3g/fpO4Nxo7msxSc32a33O78FrTmsxSc32a33O78FrbmsxSc39CEDPEQ2tzmsxSc39CEDPEQ2t7msxSc3+uMKPAoNwjmsxSc3+uMKPAoNwrk=
+        </DataArray>
+      </Points>
+      <Polys>
+        <DataArray type='Int32' Name='connectivity' format='binary'>
+4AEAAAAAAAAAAAAAAQAAAAIAAAADAAAAAwAAAAIAAAAEAAAABQAAAAUAAAAEAAAABgAAAAcAAAAHAAAABgAAAAgAAAAJAAAACQAAAAgAAAAKAAAACwAAAAsAAAAKAAAADAAAAA0AAAANAAAADAAAAA4AAAAPAAAADwAAAA4AAAAQAAAAEQAAABEAAAAQAAAAEgAAABMAAAATAAAAEgAAABQAAAAVAAAAFQAAABQAAAAWAAAAFwAAABcAAAAWAAAAGAAAABkAAAAZAAAAGAAAABoAAAAbAAAAGwAAABoAAAAcAAAAHQAAAB0AAAAcAAAAHgAAAB8AAAAfAAAAHgAAACAAAAAhAAAAIQAAACAAAAAiAAAAIwAAACMAAAAiAAAAJAAAACUAAAAlAAAAJAAAACYAAAAnAAAAJwAAACYAAAAoAAAAKQAAACkAAAAoAAAAKgAAACsAAAArAAAAKgAAACwAAAAtAAAALQAAACwAAAAuAAAALwAAAC8AAAAuAAAAMAAAADEAAAAxAAAAMAAAADIAAAAzAAAAMwAAADIAAAA0AAAANQAAADUAAAA0AAAANgAAADcAAAA3AAAANgAAADgAAAA5AAAAOQAAADgAAAA6AAAAOwAAADsAAAA6AAAAPAAAAD0AAAA=
+        </DataArray>
+        <DataArray type='Int32' Name='offsets' format='binary'>
+eAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAA=
+        </DataArray>
+      </Polys>
+      <CellData>
+        <DataArray type='Float32' Name='T' format='binary'>
+eAAAAAAAAAAzk5JDM5OSQzOTkkMzk5JDM5OSQzOTkkMzk5JDM5OSQzOTkkMzk5JDM5OSQzOTkkMzk5JDM5OSQ26ukkNxx5JDH+WSQ/r9kkO8CpNDjAmTQzcAk0OY85JDtOaSQ53bkkMF0pJDC86SQ8rVkkN30ZJDsrySQzOTkkM=
+        </DataArray>
+        <DataArray type='Float32' Name='alphat' format='binary'>
+eAAAAAAAAADJ+Uk3EflJNxn5STc7+Uk3b/lJN6j5STfn+Uk3JvpJN2P6STeb+kk3zPpJN/X6STcV+0k3JPtJN6lASjf7OE83ywhUNzvIVzfpKFo3iEFbN3g6WzfGSFs3bQhdN8s3YjcSe2s3tYCBNzFCsTcCqPY3woPRNyT7STc=
+        </DataArray>
+        <DataArray type='Float32' Name='k' format='binary'>
+eAAAAAAAAAAAAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AACAP7OwuD5v3J4+7T2SPsRrjT62eYw+42uQPln2lz6TWaE+n8irPt1ktj7aa78+YerCPiVTzD6dogM/5zsAPwAAgD8=
+        </DataArray>
+        <DataArray type='Float32' Name='nut' format='binary'>
+eAAAAAAAAACsxSc3rMUnN6zFJzesxSc3rMUnN6zFJzesxSc3rMUnN6zFJzesxSc3rMUnN6zFJzesxSc3rMUnN6AeKDeYXSw33YEwN/G+Mze+yTU3GrI2N5+gNjfanDY3gAE4N0pEPDf07EM32nlXN4Z/kzeLOM036TiuN6zFJzc=
+        </DataArray>
+        <DataArray type='Float32' Name='omega' format='binary'>
+eAAAAAAAAAAAUMNHAFDDRwBQw0cAUMNHAFDDRwBQw0cAUMNHAFDDRwBQw0cAUMNHAFDDRwBQw0cAUMNHAFDDR8KdDEdg8etGqBrURptqyUZ60sVGYV7KRssD1UY1MeJG6v7uRq8D+EZXHfpGpJLnRopQsUbhNKRG5Wy8RgBQw0c=
+        </DataArray>
+        <DataArray type='Float32' Name='p' format='binary'>
+eAAAAAAAAAAq5cVHd+TFR3/kxUeg5MVH0+TFRwrlxUdI5cVHhuXFR8LlxUf55cVHKObFR1DmxUdw5sVHf+bFR4DmxUeA5sVHgObFR4DmxUeA5sVHgObFR4DmxUeA5sVHgObFR4DmxUeA5sVHgObFR4DmxUeA5sVHgObFR3/mxUc=
+        </DataArray>
+        <DataArray type='Float32' Name='rDeltaT' format='binary'>
+eAAAAAAAAACcBQZMo0f/S6cf80vci+dLM4XcS/QE0ku4BMhLZn6+SzBstUuPyKxLP46kSzy4nEuAlphLgJaYS4CWmEuAlphLgJaYS4CWmEuAlphLgJaYS4CWmEuAlphLgJaYS4CWmEuAlphLgJaYS4CWmEuAlphLgJaYS4CWmEs=
+        </DataArray>
+        <DataArray type='Float32' Name='rho' format='binary'>
+eAAAAAAAAABiGJo/1heaP9wXmj/2F5o/HhiaP0kYmj95GJo/qRiaP9gYmj8CGZo/KBmaP0cZmj9fGZo/axmaP9D8mT+T4pk/fMOZP3upmT8mnJk/ZJ2ZPySnmT9XtJk/08GZP3DNmT9915k/p9uZP4rTmT8R2Jk/2O2ZP2sZmj8=
+        </DataArray>
+        <DataArray type='Float32' Name='U' NumberOfComponents='3' format='binary'>
+aAEAAAAAAACqvwZAAAAAAAAAAADLaCZAAAAAAAAAAABKMyVAAAAAAAAAAAC5uR9AAAAAAAAAAABBBxdAAAAAAAAAAAAc9AxAAAAAAAAAAAAGyQBAAAAAAAAAAAAJuuY/AAAAAAAAAADWIMk/AAAAAAAAAAAsqak/136WowAAAADFaog/iYPjIwAAAAC6Akk/8ZMdowAAAABPm+k+miisIgAAAADNKQg+R6s8ogAAAABQpU6+BQ5ePrLUtSwLYwe/1FmzPnjRjSxumky/KYfqPtAHhawjkXm/0/gHP8Zn0Kxni4a/EOAVPzaKgKzSDYW/rbwhPxnOzauiw3S/ss4qPyTp3KvrHlO/Gy4vP8SEKaw/Xyu/dT8uP/nOryya/QW/AVIwPy6JeSzAoda+Qm08P+G1m6zDKuu+97VXP5S9CSwulFy/FPGJPysOaSxQI6K/pPuEP53uJSwPoAa/XSHcvehHSit2twQ+AAAAAAAAAAA=
+        </DataArray>
+      </CellData>
+    </Piece>
+  </PolyData>
+</VTKFile>

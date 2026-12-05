@@ -1,0 +1,200 @@
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4136221e-07, Final residual = 2.9452493e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1542432e-07, Final residual = 8.4156971e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.4832405e-05, Final residual = 1.5744931e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8686597e-08, Final residual = 2.2822972e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0471733e-05, Final residual = 5.1441014e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0937898e-05, Final residual = 7.1283231e-10, No Iterations 2
+ExecutionTime = 325.83 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.0037711537 0.39946984
+Time = 9.9857147e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4135643e-07, Final residual = 2.9551929e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1580391e-07, Final residual = 8.4400376e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.4868546e-05, Final residual = 1.5798451e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.868881e-08, Final residual = 2.2709858e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0467719e-05, Final residual = 5.1469758e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0887139e-05, Final residual = 7.1169115e-10, No Iterations 2
+ExecutionTime = 325.88 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.0037711585 0.39919661
+Time = 9.9871432e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4135102e-07, Final residual = 2.9566317e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1618061e-07, Final residual = 8.4639322e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.489921e-05, Final residual = 1.5835372e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8691027e-08, Final residual = 2.2970012e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0464584e-05, Final residual = 5.1520696e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0835897e-05, Final residual = 7.1176621e-10, No Iterations 2
+ExecutionTime = 325.92 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.0037711635 0.39890713
+Time = 9.9885718e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.413462e-07, Final residual = 2.9665904e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1655884e-07, Final residual = 8.4887206e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.4934784e-05, Final residual = 1.5884763e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8703048e-08, Final residual = 2.2833447e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0461094e-05, Final residual = 5.1501723e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0784184e-05, Final residual = 7.1151521e-10, No Iterations 2
+ExecutionTime = 325.97 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.0037711682 0.39860194
+Time = 9.9900003e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4134139e-07, Final residual = 2.9699867e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1692805e-07, Final residual = 8.5148203e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.4965911e-05, Final residual = 1.5929475e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8714004e-08, Final residual = 2.2611545e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0457243e-05, Final residual = 5.1412724e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0721588e-05, Final residual = 7.1073276e-10, No Iterations 2
+ExecutionTime = 326.01 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.003771173 0.39828228
+Time = 9.9914288e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4133628e-07, Final residual = 2.976232e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1730121e-07, Final residual = 8.537571e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.5000935e-05, Final residual = 1.5979309e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8724869e-08, Final residual = 2.2928938e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0452678e-05, Final residual = 5.1410605e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0656865e-05, Final residual = 7.0731346e-10, No Iterations 2
+ExecutionTime = 326.06 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.0037711777 0.39794934
+Time = 9.9928574e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.413308e-07, Final residual = 2.9843802e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1766471e-07, Final residual = 8.5612668e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.5034655e-05, Final residual = 1.6021779e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8737888e-08, Final residual = 2.3038278e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0449362e-05, Final residual = 5.1398624e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.058605e-05, Final residual = 7.0733938e-10, No Iterations 2
+ExecutionTime = 326.1 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.0037711825 0.39760372
+Time = 9.9942859e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4132523e-07, Final residual = 2.9850787e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1802203e-07, Final residual = 8.5821363e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.5067258e-05, Final residual = 1.6065773e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8747512e-08, Final residual = 2.2813089e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0446734e-05, Final residual = 5.1387532e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0511304e-05, Final residual = 7.0741519e-10, No Iterations 2
+ExecutionTime = 326.15 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.0037711872 0.39724605
+Time = 9.9957144e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4132031e-07, Final residual = 2.9926605e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1838216e-07, Final residual = 8.6080509e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.5098468e-05, Final residual = 1.6114881e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8754409e-08, Final residual = 2.2778181e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0444868e-05, Final residual = 5.1357647e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0436657e-05, Final residual = 7.0755054e-10, No Iterations 2
+ExecutionTime = 326.19 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.003771192 0.39687718
+Time = 9.9971429e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4131441e-07, Final residual = 3.0002214e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1873235e-07, Final residual = 8.6291058e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.5134223e-05, Final residual = 1.6155795e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8761101e-08, Final residual = 2.2732332e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0442616e-05, Final residual = 5.1376106e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0362106e-05, Final residual = 7.0796973e-10, No Iterations 2
+ExecutionTime = 326.24 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.0037711967 0.39649591
+Time = 9.9985715e-06
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4130818e-07, Final residual = 3.0066043e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1907931e-07, Final residual = 8.6568146e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.5162128e-05, Final residual = 1.6192995e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8771595e-08, Final residual = 2.3078472e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0440332e-05, Final residual = 5.1379566e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0287654e-05, Final residual = 7.0819657e-10, No Iterations 2
+ExecutionTime = 326.28 s  ClockTime = 327 s
+
+deltaT = 1.4285293e-09
+Mean and max Courant Numbers = 0.0037712014 0.39608727
+Time = 1e-05
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUz, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 1.4130089e-07, Final residual = 3.0141404e-16, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 3.1941143e-07, Final residual = 8.677745e-16, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 2.5197822e-05, Final residual = 1.6251873e-14, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8778752e-08, Final residual = 2.2983829e-16, No Iterations 2
+smoothSolver:  Solving for omega, Initial residual = 3.0437824e-05, Final residual = 5.1447905e-10, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 6.0213503e-05, Final residual = 7.0854763e-10, No Iterations 2
+ExecutionTime = 326.34 s  ClockTime = 327 s
+
+End
+

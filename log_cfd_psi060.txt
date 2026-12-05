@@ -1,0 +1,5 @@
+single   baldor2hp  cont    484 W | R  17.83  avg    482  peak    905  D  114 mm   15065 rpm  U   90  gear 1: 8.2  At  8.2 mm2  eps 2.17  p1  155 psig  end tank   97  I  7.1/ 5.0
+curtis   baldor2hp  cont    544 W | R  14.33  avg    541  peak    941  D  109 mm   15474 rpm  U   89  gear 1: 9.2  At  9.4 mm2  eps 1.98  p1  143 psig  end tank   92  I  8.1/ 6.0
+rateau2  baldor2hp  cont    676 W | no feasible snap
+rateau3  baldor2hp  cont    818 W | R  10.00  avg    817  peak   1412  D  152 mm   11243 rpm  U   90  gear 1: 6.4  At 11.2 mm2  eps 4.28  p1  126 psig  end tank   87  I 11.9/ 8.8
+time 1642.4354176521301

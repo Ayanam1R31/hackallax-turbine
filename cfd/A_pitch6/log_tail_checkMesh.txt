@@ -1,0 +1,104 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2606                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _481094f-20260618 OPENFOAM=2606 version=2606
+Arch   : "LSB;label=32;scalar=64"
+Exec   : checkMesh
+Date   : Dec 03 2026
+Time   : 15:38:03
+Host   : (removed)
+PID    : 5177
+I/O    : uncollated
+Case   : ~/cfdai_cases/hackallax_cascade/A_pitch6
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+memory pool : not available
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+
+--> FOAM Warning : allowSystemOperations : Allowing user-supplied system call operations.
+                   This can be a security risk if running untrusted cases
+                   through e.g. 'coded' on-the-fly-compilation functionality.
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Check mesh...
+
+Time = 0
+
+Mesh stats 
+    points:           30282
+    internal points:  0
+    faces:            93993
+    internal faces:   40007
+    cells:            26284
+    faces per cell:   5.0981586
+    boundary patches: 6
+    point zones:      0
+    face zones:       0
+    cell zones:       1
+
+Overall number of cells of each type:
+    hexahedra:     2580
+    prisms:        23704
+    wedges:        0
+    pyramids:      0
+    tet wedges:    0
+    tetrahedra:    0
+    polyhedra:     0
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+    Patch               Faces    Points     Surface topology
+    outlet              38       78       ok (non-closed singly connected)  
+    inlet               38       78       ok (non-closed singly connected)  
+    cyc_lo              413      828      ok (non-closed singly connected)  
+    cyc_hi              413      828      ok (non-closed singly connected)  
+    blade               516      1032     ok (non-closed singly connected)  
+    frontBack           52568    30282    ok (non-closed singly connected)  
+    ".*"                53986    30282    ok (closed singly connected)      
+
+
+Checking faceZone topology for multiply connected surfaces...
+    No faceZones found.
+
+Checking basic cellZone addressing...
+    CellZone            Cells        Points       Volume       BoundingBox
+    fluid               26284        30282        1.5422468e-08 (-0.008 -0.032701042 0) (0.02 0.005698034 0.0001)
+
+Checking basic pointZone addressing...
+    No pointZones found.
+
+Checking geometry...
+    Overall domain bounding box (-0.008 -0.032701042 0) (0.02 0.005698034 0.0001)
+    Mesh has 2 geometric (non-empty/wedge) directions (1 1 0)
+    Mesh has 2 solution (non-empty) directions (1 1 0)
+    All edges aligned with or perpendicular to non-empty directions.
+    Boundary openness (4.2343539e-18 1.3481632e-17 1.0194051e-20) OK.
+    Max cell openness = 2.1711852e-16 OK.
+    Max aspect ratio = 3.6209929 OK.
+    Minimum face area = 3.2539417e-10. Maximum face area = 2.1738201e-08.  Face area magnitudes OK.
+    Min volume = 3.2539417e-14. Max volume = 1.7225594e-12.  Total volume = 1.5422468e-08.  Cell volumes OK.
+    Mesh non-orthogonality Max: 41.442489 average: 3.9989779
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 0.66744185 OK.
+    Coupled point location match (average 0) OK.
+
+Mesh OK.
+
+End
+

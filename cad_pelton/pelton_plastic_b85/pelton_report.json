@@ -1,0 +1,195 @@
+{
+ "design": {
+  "D_pitch": 159.873754236418,
+  "throat_total_eff_mm2": 9.84684165032292,
+  "eps": 1.6618532211677643,
+  "jets": 2,
+  "at_n": 5.155,
+  "w_t": 1.718,
+  "w_e": 2.856,
+  "d_j": 3.303,
+  "B": 10.569,
+  "L": 9.248,
+  "depth": 2.542,
+  "z": 39,
+  "cup": [
+   2.854,
+   3.852,
+   4.162,
+   1.31,
+   2.683,
+   2.542
+  ],
+  "case_width": 24,
+  "nozzle_exit_y": -40.14
+ },
+ "bucket": {
+  "cnc": {
+   "solids": 1,
+   "volume_cm3": 0.509,
+   "size_mm": [
+    16.0,
+    10.0,
+    20.8
+   ]
+  },
+  "print": {
+   "solids": 1,
+   "volume_cm3": 0.509,
+   "size_mm": [
+    16.0,
+    20.8,
+    10.0
+   ]
+  }
+ },
+ "wheel_plate_hub": {
+  "cnc": {
+   "solids": 1,
+   "volume_cm3": 52.492,
+   "size_mm": [
+    6.0,
+    152.8,
+    152.8
+   ]
+  },
+  "print": {
+   "solids": 1,
+   "volume_cm3": 52.492,
+   "size_mm": [
+    6.0,
+    152.8,
+    152.8
+   ]
+  }
+ },
+ "wheel_plate": {
+  "cnc": {
+   "solids": 1,
+   "volume_cm3": 49.059,
+   "size_mm": [
+    3.0,
+    152.8,
+    152.8
+   ]
+  },
+  "print": {
+   "solids": 1,
+   "volume_cm3": 49.059,
+   "size_mm": [
+    3.0,
+    152.8,
+    152.8
+   ]
+  }
+ },
+ "nozzle_base": {
+  "cnc": {
+   "solids": 1,
+   "volume_cm3": 6.18,
+   "size_mm": [
+    13.5,
+    27.9,
+    20.6
+   ]
+  },
+  "print": {
+   "solids": 1,
+   "volume_cm3": 6.18,
+   "size_mm": [
+    13.5,
+    27.9,
+    20.6
+   ]
+  }
+ },
+ "nozzle_cover": {
+  "cnc": {
+   "solids": 1,
+   "volume_cm3": 4.052,
+   "size_mm": [
+    10.5,
+    27.9,
+    20.6
+   ]
+  },
+  "print": {
+   "solids": 1,
+   "volume_cm3": 4.052,
+   "size_mm": [
+    10.5,
+    27.9,
+    20.6
+   ]
+  }
+ },
+ "side_plate_shaft_end": {
+  "cnc": {
+   "solids": 1,
+   "volume_cm3": 412.335,
+   "size_mm": [
+    10.0,
+    242.0,
+    242.0
+   ]
+  },
+  "print": {
+   "solids": 1,
+   "volume_cm3": 412.335,
+   "size_mm": [
+    10.0,
+    242.0,
+    242.0
+   ]
+  }
+ },
+ "side_plate_blind": {
+  "cnc": {
+   "solids": 1,
+   "volume_cm3": 412.412,
+   "size_mm": [
+    10.0,
+    242.0,
+    242.0
+   ]
+  },
+  "print": {
+   "solids": 1,
+   "volume_cm3": 412.412,
+   "size_mm": [
+    10.0,
+    242.0,
+    242.0
+   ]
+  }
+ },
+ "spacer": {
+  "cnc": {
+   "solids": 1,
+   "volume_cm3": 0.631,
+   "size_mm": [
+    7.5,
+    16.0,
+    16.0
+   ]
+  },
+  "print": {
+   "solids": 1,
+   "volume_cm3": 0.631,
+   "size_mm": [
+    7.5,
+    16.0,
+    16.0
+   ]
+  }
+ },
+ "assembly": {
+  "solids": 54,
+  "volume_cm3": 982.807,
+  "size_mm": [
+   87.0,
+   242.0,
+   242.0
+  ]
+ }
+}

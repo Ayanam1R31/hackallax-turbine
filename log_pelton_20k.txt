@@ -1,0 +1,4 @@
+pelton_plastic_b85   avg   584 peak  1087  D  160 mm   10582 rpm  U   89  gear 1: 4.7  At  9.85 mm2  eps 1.66  R 22.50  p1  139
+pelton_alu_b85       avg   831 peak  1422  D  145 mm   19983 rpm  U  151  gear 1:10.0  At 10.66 mm2  eps 1.56  R 13.33  p1  131
+pelton_alu_b70       avg   739 peak  1268  D  140 mm   19831 rpm  U  146  gear 1: 8.2  At 10.89 mm2  eps 1.52  R 22.50  p1  129
+rateau3_alu_p72      avg   998 peak  1593  D  115 mm   19427 rpm  U  117  gear 1: 7.2  At  9.06 mm2  eps 3.74  R 22.50  p1  146

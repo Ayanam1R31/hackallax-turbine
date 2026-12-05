@@ -1,0 +1,200 @@
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 7.1770813e-05, Final residual = 3.2615526e-09, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 1.1179358e-05, Final residual = 3.0713276e-10, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 4.5996899e-05, Final residual = 1.2195504e-13, No Iterations 4
+smoothSolver:  Solving for omega, Initial residual = 0.00026054915, Final residual = 4.9829555e-08, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.0010025136, Final residual = 2.1376743e-07, No Iterations 2
+bounding k, min: -80.752854 max: 11228.991 average: 96.417198
+ExecutionTime = 237.56 s  ClockTime = 238 s
+
+forces forces write:
+    Sum of forces
+        Total    : (0.046880529 0.2365604 1.3358657e-19)
+        Pressure : (0.046426232 0.23668115 1.3358297e-19)
+        Viscous  : (0.0004542971 -0.00012074315 3.6064291e-24)
+    Sum of moments
+        Total    : (-1.182802e-05 2.3440265e-06 0.0010031163)
+        Pressure : (-1.1834057e-05 2.3213116e-06 0.0010058176)
+        Viscous  : (6.0371573e-09 2.2714855e-08 -2.7012592e-06)
+deltaT = 1.1498054e-08
+Mean and max Courant Numbers = 0.069639039 0.39986241
+Time = 3.7777687e-05
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 7.9978574e-05, Final residual = 5.6199013e-09, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 1.134572e-05, Final residual = 3.7822984e-10, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 4.6216431e-05, Final residual = 1.2800419e-13, No Iterations 4
+smoothSolver:  Solving for omega, Initial residual = 0.0002611668, Final residual = 5.0761886e-08, No Iterations 2
+bounding omega, min: -14542.57 max: 10566278 average: 447305.48
+smoothSolver:  Solving for k, Initial residual = 0.0010036303, Final residual = 2.2058276e-07, No Iterations 2
+bounding k, min: -128.70123 max: 11236.124 average: 96.464188
+ExecutionTime = 237.63 s  ClockTime = 238 s
+
+forces forces write:
+    Sum of forces
+        Total    : (0.045680192 0.23858554 1.3358453e-19)
+        Pressure : (0.045225914 0.2387059 1.3358088e-19)
+        Viscous  : (0.00045427812 -0.00012035965 3.6419578e-24)
+    Sum of moments
+        Total    : (-1.1929277e-05 2.2840096e-06 0.0010068317)
+        Pressure : (-1.1935295e-05 2.2612957e-06 0.0010095314)
+        Viscous  : (6.0179826e-09 2.2713906e-08 -2.699673e-06)
+deltaT = 1.1502057e-08
+Mean and max Courant Numbers = 0.06966404 0.39984949
+Time = 3.7789189e-05
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 8.6921796e-05, Final residual = 8.343105e-09, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 1.1758766e-05, Final residual = 4.441925e-10, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 4.5875536e-05, Final residual = 1.3476749e-13, No Iterations 4
+smoothSolver:  Solving for omega, Initial residual = 0.00026302976, Final residual = 6.507374e-08, No Iterations 2
+bounding omega, min: -208014.58 max: 10563999 average: 447296.58
+smoothSolver:  Solving for k, Initial residual = 0.0010047208, Final residual = 2.2772922e-07, No Iterations 2
+bounding k, min: -173.78072 max: 11242.838 average: 96.511367
+ExecutionTime = 237.69 s  ClockTime = 238 s
+
+forces forces write:
+    Sum of forces
+        Total    : (0.044473021 0.24059388 1.3360616e-19)
+        Pressure : (0.044018753 0.24071388 1.3360249e-19)
+        Viscous  : (0.00045426739 -0.0001200014 3.6670493e-24)
+    Sum of moments
+        Total    : (-1.2029694e-05 2.223651e-06 0.0010104596)
+        Pressure : (-1.2035694e-05 2.2009377e-06 0.0010131577)
+        Viscous  : (6.0000702e-09 2.271337e-08 -2.6981219e-06)
+deltaT = 1.1506371e-08
+Mean and max Courant Numbers = 0.069690339 0.39984399
+Time = 3.7800695e-05
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 8.9878631e-05, Final residual = 9.8182971e-09, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 1.198194e-05, Final residual = 4.6462327e-10, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 4.6783118e-05, Final residual = 1.40547e-13, No Iterations 4
+smoothSolver:  Solving for omega, Initial residual = 0.00026338634, Final residual = 7.0847228e-08, No Iterations 2
+bounding omega, min: -276605.84 max: 10561218 average: 447294.26
+smoothSolver:  Solving for k, Initial residual = 0.0010057035, Final residual = 2.3425521e-07, No Iterations 2
+bounding k, min: -204.92141 max: 11255.652 average: 96.559222
+ExecutionTime = 237.75 s  ClockTime = 238 s
+
+forces forces write:
+    Sum of forces
+        Total    : (0.043267507 0.24257601 1.3364514e-19)
+        Pressure : (0.042813254 0.24269568 1.3364145e-19)
+        Viscous  : (0.000454253 -0.00011967276 3.6888321e-24)
+    Sum of moments
+        Total    : (-1.21288e-05 2.1633754e-06 0.001013981)
+        Pressure : (-1.2134784e-05 2.1406627e-06 0.0010166776)
+        Viscous  : (5.9836382e-09 2.271265e-08 -2.6966093e-06)
+deltaT = 1.1510996e-08
+Mean and max Courant Numbers = 0.069717717 0.39989457
+Time = 3.7812206e-05
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 9.1710964e-05, Final residual = 1.1006469e-08, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 1.196184e-05, Final residual = 5.0337979e-10, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 4.4354434e-05, Final residual = 1.3993256e-13, No Iterations 4
+smoothSolver:  Solving for omega, Initial residual = 0.0002636302, Final residual = 7.0342498e-08, No Iterations 2
+bounding omega, min: -278792.71 max: 10557938 average: 447295.82
+smoothSolver:  Solving for k, Initial residual = 0.0010065779, Final residual = 2.3891788e-07, No Iterations 2
+bounding k, min: -222.93324 max: 11268.919 average: 96.607702
+ExecutionTime = 237.81 s  ClockTime = 238 s
+
+forces forces write:
+    Sum of forces
+        Total    : (0.04206918 0.24451926 1.3370946e-19)
+        Pressure : (0.041614933 0.24463864 1.3370576e-19)
+        Viscous  : (0.0004542471 -0.00011937749 3.7016798e-24)
+    Sum of moments
+        Total    : (-1.2225963e-05 2.103459e-06 0.0010173746)
+        Pressure : (-1.2231932e-05 2.0807466e-06 0.0010200698)
+        Viscous  : (5.9688745e-09 2.2712355e-08 -2.6951403e-06)
+deltaT = 1.1514082e-08
+Mean and max Courant Numbers = 0.069735703 0.39992457
+Time = 3.7823721e-05
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 8.9818848e-05, Final residual = 1.0169963e-08, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 1.1960494e-05, Final residual = 4.5082965e-10, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 4.8129153e-05, Final residual = 1.4560032e-13, No Iterations 4
+smoothSolver:  Solving for omega, Initial residual = 0.00026382572, Final residual = 6.6776935e-08, No Iterations 2
+bounding omega, min: -242952.54 max: 10554161 average: 447299.89
+smoothSolver:  Solving for k, Initial residual = 0.0010072157, Final residual = 2.4178432e-07, No Iterations 2
+bounding k, min: -228.54479 max: 11281.808 average: 96.656771
+ExecutionTime = 237.87 s  ClockTime = 238 s
+
+forces forces write:
+    Sum of forces
+        Total    : (0.040888305 0.24641117 1.3380066e-19)
+        Pressure : (0.040434063 0.24653029 1.3379695e-19)
+        Viscous  : (0.0004542421 -0.0001191205 3.714308e-24)
+    Sum of moments
+        Total    : (-1.2320559e-05 2.0444152e-06 0.0010206171)
+        Pressure : (-1.2326515e-05 2.0217031e-06 0.0010233108)
+        Viscous  : (5.9560251e-09 2.2712105e-08 -2.693721e-06)
+deltaT = 1.1516243e-08
+Mean and max Courant Numbers = 0.069747361 0.39994998
+Time = 3.7835237e-05
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 9.1918619e-05, Final residual = 1.1727999e-08, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 1.1699218e-05, Final residual = 5.5354136e-10, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for e, Initial residual = 3.8370469e-05, Final residual = 1.3004174e-13, No Iterations 4
+smoothSolver:  Solving for omega, Initial residual = 0.00026392334, Final residual = 6.3600334e-08, No Iterations 2
+bounding omega, min: -213576.04 max: 10549892 average: 447304.42
+smoothSolver:  Solving for k, Initial residual = 0.0010078423, Final residual = 2.4598358e-07, No Iterations 2
+bounding k, min: -240.76794 max: 11294.312 average: 96.705588
+ExecutionTime = 237.94 s  ClockTime = 238 s
+
+forces forces write:
+    Sum of forces
+        Total    : (0.039729847 0.2482401 1.3390806e-19)
+        Pressure : (0.0392756 0.24835901 1.3390434e-19)
+        Viscous  : (0.00045424766 -0.00011890345 3.723756e-24)
+    Sum of moments
+        Total    : (-1.2412005e-05 1.9864924e-06 0.0010236878)
+        Pressure : (-1.241795e-05 1.96378e-06 0.0010263801)
+        Viscous  : (5.9451726e-09 2.2712383e-08 -2.6923554e-06)
+deltaT = 1.1517787e-08
+Mean and max Courant Numbers = 0.069756293 0.39995572
+Time = 3.7846755e-05
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUx, Initial residual = 0, Final residual = 0, No Iterations 0
+diagonal:  Solving for rhoUy, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 8.8899692e-05, Final residual = 9.7364257e-09, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 1.1837798e-05, Final residual = 3.860093e-10, No Iterations 2
+diagonal:  Solving for rhoE, Initial residual = 0, Final residual = 0, No Iterations 0
+[stack trace]
+=============
+#1  Foam::sigFpe::sigHandler(int) in <platforms>/linux64GccDPInt32Opt/lib/libOpenFOAM.so
+#2  ? in /lib/x86_64-linux-gnu/libc.so.6
+#3  ? in /lib/x86_64-linux-gnu/libm.so.6
+#4  ? in <platforms>/linux64GccDPInt32Opt/lib/libfluidThermophysicalModels.so
+#5  ? in <platforms>/linux64GccDPInt32Opt/lib/libfluidThermophysicalModels.so
+#6  ? in <platforms>/linux64GccDPInt32Opt/bin/rhoCentralFoam
+#7  ? in /lib/x86_64-linux-gnu/libc.so.6
+#8  __libc_start_main in /lib/x86_64-linux-gnu/libc.so.6
+#9  ? in <platforms>/linux64GccDPInt32Opt/bin/rhoCentralFoam
+=============

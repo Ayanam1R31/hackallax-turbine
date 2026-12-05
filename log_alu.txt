@@ -1,0 +1,2 @@
+rateau3_alu2700_p72  avg   994 peak  1581  D  112 mm   19560 rpm  U  115  gear 1: 7.3  At  9.82 mm2  eps 3.86  R 22.50  p1  139
+rateau3_alu2700_152  avg   824 peak  1371  D  160 mm   10709 rpm  U   90  gear 1: 6.6  At 14.93 mm2  eps 3.30  R  8.76  p1  100

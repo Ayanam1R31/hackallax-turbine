@@ -1,0 +1,19 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volVectorField;
+    object U;
+}
+
+dimensions [0 1 -1 0 0 0 0];
+internalField uniform (152.261 380.679 0);
+boundaryField
+{
+    inlet { type fixedValue; value uniform (152.261 380.679 0); }
+    outlet { type zeroGradient; }
+    blade { type noSlip; }
+    cyc_lo { type cyclicAMI; }
+    cyc_hi { type cyclicAMI; }
+    frontBack { type empty; }
+}

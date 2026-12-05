@@ -1,0 +1,13 @@
+single   baldor1hp  cont    508 W | no feasible snap
+single   baldor2hp  cont    564 W | R  16.00  avg    558  peak   1010  D  177 mm    9584 rpm  U   89  gear 1: 5.2  At  9.0 mm2  eps 1.74  p1  147 psig  end tank   94  I  8.0/ 5.7
+single   pittman12  cont      0 W | no feasible snap
+curtis   baldor1hp  cont    734 W | no feasible snap
+curtis   baldor2hp  cont    814 W | R  18.00  avg    812  peak   1437  D   95 mm   18112 rpm  U   90  gear 1: 7.8  At  9.6 mm2  eps 1.70  p1  141 psig  end tank   92  I  8.9/ 6.5
+curtis   pittman12  cont     33 W | no feasible snap
+rateau2  baldor1hp  cont    725 W | no feasible snap
+rateau2  baldor2hp  cont    783 W | R  22.50  avg    773  peak   1401  D  131 mm   12829 rpm  U   88  gear 1: 5.0  At 10.8 mm2  eps 2.91  p1  130 psig  end tank   88  I  7.9/ 5.7
+rateau2  pittman12  cont      7 W | no feasible snap
+rateau3  baldor1hp  cont    767 W | no feasible snap
+rateau3  baldor2hp  cont    897 W | R  13.67  avg    897  peak   1428  D  155 mm   11030 rpm  U   90  gear 1: 5.4  At 13.9 mm2  eps 2.67  p1  107 psig  end tank   82  I 10.2/ 7.9
+rateau3  pittman12  cont     34 W | no feasible snap
+time 1912.7394933700562

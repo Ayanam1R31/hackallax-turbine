@@ -1,0 +1,25 @@
+{
+ "blade": {
+  "name": "T_m30_N100",
+  "chord_x": 0.008,
+  "metal": 30,
+  "metal_out": null,
+  "t_max": 0.0018,
+  "t_edge": 0.0008,
+  "pitch": 0.00479,
+  "span": 0.0001,
+  "h_blade": 6e-05,
+  "h_far": 0.00016,
+  "first": 2.5e-05,
+  "boundary_layer": false,
+  "up": 1.0,
+  "shape": "const_area",
+  "down": 1.5
+ },
+ "inflow": {
+  "w": 136,
+  "beta": 29.7,
+  "T": 208,
+  "p": 101325
+ }
+}

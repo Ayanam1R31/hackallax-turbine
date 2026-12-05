@@ -1,0 +1,19 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    object T;
+}
+
+dimensions [0 0 0 1 0 0 0];
+internalField uniform 245;
+boundaryField
+{
+    inlet { type totalTemperature; T0 uniform 266.524; gamma 1.4; value uniform 245; }
+    outlet { type inletOutlet; inletValue uniform 245; value uniform 245; }
+    blade { type zeroGradient; }
+    cyc_lo { type cyclicAMI; }
+    cyc_hi { type cyclicAMI; }
+    frontBack { type empty; }
+}

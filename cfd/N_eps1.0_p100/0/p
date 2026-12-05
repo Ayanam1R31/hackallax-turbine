@@ -1,0 +1,20 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    object p;
+}
+
+dimensions [1 -1 -2 0 0 0 0];
+internalField uniform 101325.0;
+boundaryField
+{
+    inlet { type totalPressure; p0 uniform 790800.7; psi thermo:psi; gamma 1.4; value uniform 790800.7; }
+    nozzle { type zeroGradient; }
+    entrain { type totalPressure; p0 uniform 101325.0; psi thermo:psi; gamma 1.4; value uniform 101325.0; }
+    ambient { type totalPressure; p0 uniform 101325.0; psi thermo:psi; gamma 1.4; value uniform 101325.0; }
+    outlet { type fixedValue; value uniform 101325.0; }
+    wedgeBack { type wedge; }
+    wedgeFront { type wedge; }
+}

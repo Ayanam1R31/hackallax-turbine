@@ -1,0 +1,30 @@
+{
+ "rotor_disk": {
+  "solids": 1,
+  "volume_cm3": 114.95963285721396,
+  "mass_PLA_g": 142.5499447429453,
+  "mass_PETG_g": 145.99873372866173
+ },
+ "diaphragm_stage1": {
+  "solids": 1,
+  "volume_cm3": 280.33640927826764,
+  "nozzles": 2,
+  "throat_diameter_mm": 2.9747293718772774
+ },
+ "diaphragm_stage2": {
+  "solids": 1,
+  "volume_cm3": 279.7995718785113,
+  "nozzles": 3,
+  "throat_diameter_mm": 3.244294515475439
+ },
+ "diaphragm_stage3": {
+  "solids": 1,
+  "volume_cm3": 278.84115869417883,
+  "nozzles": 5,
+  "throat_diameter_mm": 3.362494186946387
+ },
+ "assembly": {
+  "solids": 6,
+  "length_mm": 63.0
+ }
+}

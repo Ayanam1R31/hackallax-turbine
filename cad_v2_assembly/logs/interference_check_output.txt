@@ -1,0 +1,2 @@
+INTERFERE TRB_belt_HTD5M_25w_REF                   TRB_pulley_96T_HTD5M_spline_socket       4.8 mm3
+done, interferences: 1

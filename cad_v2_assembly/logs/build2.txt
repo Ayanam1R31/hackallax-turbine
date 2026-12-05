@@ -1,0 +1,18 @@
+SW_PID 12968
+PART REF_parallax_spline_hub type 1 saved True e0
+PART TRB_base_plate type 1 saved True e0
+PART TRB_belt_guard type 1 saved True e0
+PART TRB_belt_HTD5M_25w_REF type 1 saved True e0
+PART TRB_exhaust_deflector type 1 saved True e0
+PART TRB_foot_exhaust type 1 saved True e0
+PART TRB_foot_inlet type 1 saved True e0
+PART TRB_nut_M8 type 1 saved True e0
+PART TRB_pulley_15T_HTD5M type 1 saved True e0
+PART TRB_pulley_96T_HTD5M_spline_socket type 1 saved True e0
+PART TRB_tie_rod_M8x116 type 1 saved True e0
+PART TRB_tie_rod_M8x125 type 1 saved True e0
+ASM v2 saved True e0 comps 59 box x -90..140 y -155..125 z -125..339
+ASM EXPLODED saved True e0 comps 59 box x -180..1164 y -206..125 z -125..339
+EX System.Runtime.InteropServices.COMException (0x800706BE): The remote procedure call failed. (Exception from HRESULT: 0x800706BE)
+   at SolidWorks.Interop.sldworks.ISldWorks.CloseAllDocuments(Boolean IncludeUnsaved)
+   at B.Main(String[] a)

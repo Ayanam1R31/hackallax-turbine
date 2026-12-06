@@ -1,4 +1,4 @@
-import sys, time; sys.path.insert(0, "."); sys.path.insert(0, "C:/Users/Owen/CFDAI")
+import sys, time; sys.path.insert(0, "."); from pathlib import Path; sys.path.insert(0, str(Path.home() / "CFDAI"))
 from pathlib import Path
 from cascade_cfd import *
 from cfdai.foam.env import FoamEnv

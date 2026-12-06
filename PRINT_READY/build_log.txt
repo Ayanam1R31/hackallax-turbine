@@ -1,0 +1,11 @@
+print plenum_cover {'solids': 1, 'volume_cm3': 38.18, 'bbox': [-43.0, -61.03, 53.72, -25.0, 21.81, 91.72]}
+bought_ref npt_fitting_1_4 {'solids': 1, 'volume_cm3': 7.53, 'bbox': [-77.0, -49.07, 63.19, -33.0, -27.07, 82.25]}
+assembly {'solids': 92, 'volume_cm3': 5180.81, 'bbox': [-90.0, -155.0, -125.0, 140.0, 125.0, 339.42]}
+  overlap plenum_cover gasket_plenum_cover 1479.9 mm3
+  overlap plenum_cover npt_fitting_1_4 400.9 mm3
+  overlap casing_ring_1 gasket_ring_1 628.3 mm3
+  overlap casing_ring_1 gasket_ring_2 628.3 mm3
+  overlap casing_ring_2 gasket_ring_3 628.3 mm3
+  overlap casing_ring_2 gasket_ring_4 628.3 mm3
+  overlap casing_ring_3 gasket_ring_5 628.3 mm3
+  overlap casing_ring_3 gasket_ring_6 628.3 mm3

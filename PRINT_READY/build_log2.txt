@@ -1,0 +1,5 @@
+print plenum_cover {'solids': 1, 'volume_cm3': 38.18, 'bbox': [-43.65, -61.03, 53.72, -25.65, 21.81, 91.72]}
+gaskets gasket_plenum_cover {'solids': 1, 'volume_cm3': 1.2, 'bbox': [-25.65, -61.03, 53.72, -25.0, 21.81, 91.72]}
+bought_ref npt_fitting_1_4 {'solids': 1, 'volume_cm3': 7.53, 'bbox': [-77.65, -49.07, 63.19, -33.65, -27.07, 82.25]}
+assembly {'solids': 92, 'volume_cm3': 5180.53, 'bbox': [-90.0, -155.0, -125.0, 140.0, 125.0, 339.42]}
+done

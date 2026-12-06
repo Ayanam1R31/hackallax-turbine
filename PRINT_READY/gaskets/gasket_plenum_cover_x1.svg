@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98.834909312538mm" height="68.0mm" viewBox="0 0 98.834909312538 68.0">
+<g fill="none" stroke="black" stroke-width="0.2">
+<rect x="8.00" y="8.00" width="82.83" height="38.00" rx="5.0" ry="5.0"/>
+<rect x="18.00" y="18.00" width="62.83" height="18.00" rx="3.0" ry="3.0"/>
+<circle cx="12.50" cy="12.50" r="2.85"/>
+<circle cx="12.50" cy="41.50" r="2.85"/>
+<circle cx="49.42" cy="12.50" r="2.85"/>
+<circle cx="49.42" cy="41.50" r="2.85"/>
+<circle cx="86.33" cy="12.50" r="2.85"/>
+<circle cx="86.33" cy="41.50" r="2.85"/>
+</g>
+<line x1="5" y1="63.0" x2="55" y2="63.0" stroke="black" stroke-width="0.5"/><text x="5" y="61.0" font-size="3.5" font-family="sans-serif">50 mm check bar | plenum cover gasket (face the cover side up as drawn)</text>
+</svg>

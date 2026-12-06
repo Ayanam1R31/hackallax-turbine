@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94.8mm" height="49.4mm" viewBox="0 0 94.8 49.4">
+<g fill="none" stroke="black" stroke-width="0.2">
+<circle cx="18.70" cy="18.7" r="10.70"/>
+<circle cx="18.70" cy="18.7" r="6.50"/>
+<circle cx="46.10" cy="18.7" r="10.70"/>
+<circle cx="46.10" cy="18.7" r="6.50"/>
+</g>
+<line x1="5" y1="44.4" x2="55" y2="44.4" stroke="black" stroke-width="0.5"/><text x="5" y="42.4" font-size="3.5" font-family="sans-serif">50 mm check bar | seal-bearing washers, cut 2: OD 21.4 ID 13.0</text>
+</svg>

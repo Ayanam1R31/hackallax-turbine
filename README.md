@@ -31,7 +31,8 @@ At the event the tank is charged to about 200 psig and **regulated down to 120 p
 - **Pulley material doesn't matter:** aluminium against PLA-CF changes the average by about 2 W. Keep aluminium for the tooth strength of the 15T and for the spline socket.
 - **With only 2 rotors fitted**, expect about 70% of these numbers.
 - **The hose loss is not calibrated.** It assumes 25 ft of 6.35 mm hose plus fittings worth 6 velocity heads, so a measured hose-only blowdown should be used to check it. A full-bore 1/4" quick-disconnect is worth about 5–15%.
-- Pressures over the unregulated run are in `cad_full/views/9_pressures.png` (`plot_pressures.py`).
+- Graphs: `cad_full/views/10_event_supply.png` (pressures, rpm and power over the regulated run) and `cad_full/views/9_pressures.png` (the unregulated 225 psig run, `plot_pressures.py`).
+- Why this architecture, against 2-stage, Curtis, Pelton, radial and reaction designs: **`DESIGN_DECISION_MATRIX.md`**.
 
 ## First test results
 - With 2 stages (no third rotor) at 150 psig, the turbine held about **40 V on 10 Ω (160 W)**, at roughly 7,000 rpm by tach. The model expects about 75 V at that speed.
@@ -44,6 +45,7 @@ At the event the tank is charged to about 200 psig and **regulated down to 120 p
 ## Where to start
 - **`PRINT_READY/`**: the build to print. It is the v2 assembly (Tony's belt drive and stand) in PLA-CF for a Bambu printer at 0.12 mm, with 22×7.7×7 sealed bearings, 0.8 mm gaskets, FDM tolerances, heat-set inserts, the 1/4 NPT inlet, and Tony's stand printed in PLA-CF. Start with `PRINT_READY/README.md`.
 - **`cad_v2_assembly/`**: Tony's v2 assembly (SolidWorks + STEP), with dyno drive, stand, guards and exploded view.
+- **`DESIGN_DECISION_MATRIX.md`**: why a 3-stage axial impulse turbine, scored against the alternatives.
 - **`REPORT.md`**: the full study log. It covers the 1-D system model, the architecture search, nozzle CFD, blade-passage CFD and the PETG stress check.
 - **`cad_full/README_MANUFACTURING.md`**: how to make and assemble the printed-rotor turbine. `cad_full/BUILD.md` has the part details.
 - **`cad_full/views/`**: renders, cutaways, "how it works" and the blade CFD figure.

@@ -1,0 +1,123 @@
+{
+ "supply": {
+  "tank_psig": 200.0,
+  "regulator_psig": 120.0,
+  "hose_ft": 25.0,
+  "hose_id_mm": 6.35,
+  "k_fittings": 6.0
+ },
+ "losses": {
+  "phi": 0.96,
+  "psi": 0.72
+ },
+ "cases": [
+  {
+   "belt": "1:6.4",
+   "load_ohm": 10.0,
+   "avg_W": 585,
+   "best_1s_W": 675,
+   "turbine_rpm": 7716,
+   "blade_speed_m_s": 61.6,
+   "gen_rpm": 1206,
+   "v_max": 82,
+   "i_max_A": 8.2,
+   "plenum_start_psig": 64.6,
+   "plenum_end_psig": 45.7,
+   "tank_end_psig": 87.7,
+   "mdot_g_s": [
+    14.5,
+    12.0
+   ]
+  },
+  {
+   "belt": "1:6.4",
+   "load_ohm": 20.0,
+   "avg_W": 642,
+   "best_1s_W": 751,
+   "turbine_rpm": 11242,
+   "blade_speed_m_s": 89.7,
+   "gen_rpm": 1757,
+   "v_max": 123,
+   "i_max_A": 6.1,
+   "plenum_start_psig": 64.6,
+   "plenum_end_psig": 45.7,
+   "tank_end_psig": 87.7,
+   "mdot_g_s": [
+    14.5,
+    12.0
+   ]
+  },
+  {
+   "belt": "1:6.4",
+   "load_ohm": 33.0,
+   "avg_W": 589,
+   "best_1s_W": 696,
+   "turbine_rpm": 13772,
+   "blade_speed_m_s": 109.9,
+   "gen_rpm": 2152,
+   "v_max": 152,
+   "i_max_A": 4.6,
+   "plenum_start_psig": 64.6,
+   "plenum_end_psig": 45.7,
+   "tank_end_psig": 87.7,
+   "mdot_g_s": [
+    14.5,
+    12.0
+   ]
+  },
+  {
+   "belt": "1:8.0",
+   "load_ohm": 10.0,
+   "avg_W": 646,
+   "best_1s_W": 749,
+   "turbine_rpm": 10161,
+   "blade_speed_m_s": 81.1,
+   "gen_rpm": 1270,
+   "v_max": 87,
+   "i_max_A": 8.7,
+   "plenum_start_psig": 64.6,
+   "plenum_end_psig": 45.7,
+   "tank_end_psig": 87.7,
+   "mdot_g_s": [
+    14.5,
+    12.0
+   ]
+  },
+  {
+   "belt": "1:5.3",
+   "load_ohm": 33.0,
+   "avg_W": 621,
+   "best_1s_W": 733,
+   "turbine_rpm": 11705,
+   "blade_speed_m_s": 93.4,
+   "gen_rpm": 2208,
+   "v_max": 156,
+   "i_max_A": 4.7,
+   "plenum_start_psig": 64.6,
+   "plenum_end_psig": 45.7,
+   "tank_end_psig": 87.7,
+   "mdot_g_s": [
+    14.5,
+    12.0
+   ]
+  },
+  {
+   "belt": "1:4.8",
+   "load_ohm": 33.0,
+   "avg_W": 619,
+   "best_1s_W": 731,
+   "turbine_rpm": 10581,
+   "blade_speed_m_s": 84.5,
+   "gen_rpm": 2204,
+   "v_max": 155,
+   "i_max_A": 4.7,
+   "plenum_start_psig": 64.6,
+   "plenum_end_psig": 45.7,
+   "tank_end_psig": 87.7,
+   "mdot_g_s": [
+    14.5,
+    12.0
+   ]
+  }
+ ]
+}
